@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Struktur Data</title>
+<style>
+:root {
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #334155;
+    --accent: #60a5fa;
+    --accent-soft: #1e3a8a;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+header {
+  background: linear-gradient(135deg, #1d4ed8, #7c3aed);
+  color: #ffffff;
+  text-align: center;
+  padding: 48px 20px 64px;
+}
+header h1 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+header p {
+  margin: 0;
+  opacity: 0.85;
+}
+main {
+  max-width: 760px;
+  margin: -36px auto 40px;
+  padding: 0 20px;
+}
+section {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+h2 {
+  margin: 0 0 14px;
+  font-size: 1.1rem;
+}
+.members {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.members li {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.members li:last-child {
+  border-bottom: none;
+}
+.nim {
+  color: var(--muted);
+  font-family: Consolas, monospace;
+}
+.materi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: item;
+}
+.materi li {
+  counter-increment: item;
+  margin-bottom: 10px;
+}
+.materi li:last-child {
+  margin-bottom: 0;
+}
+.materi a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  text-decoration: none;
+  transition: 0.2s;
+}
+.materi a::before {
+  content: counter(item);
+  min-width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.materi a:hover {
+  border-color: var(--accent);
+  transform: translateX(4px);
+}
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding-bottom: 30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Struktur Data</h1>
+  <p>Resume Materi Struktur Data</p>
+</header>
+
+<main>
+  <section>
+    <h2>Anggota Kelompok</h2>
+    <ul class="members">
+      <li><span>Faizatul Alvi Widda</span><span class="nim">250411100143</span></li>
+      <li><span>Najwa Ramadani Caniago</span><span class="nim">250411100150</span></li>
+      <li><span>Rayhan Firdaus Pratama</span><span class="nim">250411100127</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Daftar Materi</h2>
+    <ol class="materi">
+      <li><a href="1.%20Stack.html">Stack</a></li>
+      <li><a href="2_Infix_Prefix_dan_Postfix.html">Infix, Prefix dan Postfix</a></li>
+      <li><a href="3_1_Sorting.html">Sorting 1</a></li>
+      <li><a href="3_2_Sorting.html">Sorting 2</a></li>
+      <li><a href="3_3_Sorting.html">Sorting 3</a></li>
+      <li><a href="4_Searching.html">Searching</a></li>
+      <li><a href="5_Hashing.html">Hashing</a></li>
+      <li><a href="6_Linked_List.html">Linked List</a></li>
+      <li><a href="8_Graph_dan_Graph_Traversal.html">Graph dan Graph Traversal</a></li>
+    </ol>
+  </section>
+</main>
+
+<footer>Struktur Data</footer>
+
+</body>
+</html>
